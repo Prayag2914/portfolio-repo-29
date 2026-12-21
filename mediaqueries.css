@@ -1,8 +1,104 @@
-@media screen and (max-width:900px) {
-    #depstop-nav{
+/* Tablets & Small Laptops (max-width: 1200px) */
+@media screen and (max-width: 1200px) {
+    #depstop-nav {
         display: none;
     }
-    #hamburger-nav{
+    #hamburger-nav {
         display: flex;
+    }
+    #experience,
+    #experiance,
+    .experience-details-container {
+        margin-top: 2rem;
+    }
+    #profile,
+    .section-container {
+        display: block;
+    }
+    section,
+    .section-container {
+        height: fit-content;
+    }
+    section {
+        margin: 0 5%;
+    }
+    .section_pic-container {
+        width: 275px;
+        height: 275px;
+        margin: 0 auto 2rem;
+    }
+    .about-containers {
+        margin-top: 0;
+    }
+}
+
+/* Mobile Phones (max-width: 600px) */
+@media screen and (max-width: 600px) {
+    #contact {
+        height: fit-content;
+        padding-bottom: 3rem;
+    }
+    #profile {
+        height: auto;
+        margin-bottom: 2rem;
+    }
+    article {
+        font-size: 1rem;
+        width: 100%;
+    }
+    .about-containers,
+    .contact-info-upper-container,
+    .btn_container {
+        flex-wrap: wrap;
+        flex-direction: column;
+        align-items: center;
+    }
+    .contact-info-upper-container {
+        width: 100%;
+        box-sizing: border-box;
+        gap: 0.5rem;
+        padding: 1rem;
+    }
+    .contact-info-container {
+        margin: 0.25rem 0;
+        text-align: center;
+        word-break: break-word;
+    }
+    .contact-info-container p,
+    .nav-link li a {
+        font-size: 1rem;
+    }
+    .experience-sub-title {
+        font-size: 1.25rem;
+    }
+    .logo {
+        font-size: 1.5rem;
+    }
+    .nav-link {
+        flex-direction: column;
+        gap: 0.5rem;
+        text-align: center;
+    }
+    .section_pic-container {
+        width: 220px;
+        height: 220px;
+        justify-content: center;
+    }
+    .section_text_p2 {
+        font-size: 1.25rem;
+    }
+    .title {
+        font-size: 2rem;
+    }
+    .text-container {
+        text-align: justify;
+    }
+    .details-container {
+        min-width: unset;
+        width: 100%;
+        box-sizing: border-box;
+    }
+    .btn {
+        width: 10rem;
     }
 }
